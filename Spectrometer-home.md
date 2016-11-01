@@ -8,6 +8,6 @@ but it still works with any USB camera and you can do fun things by simply compi
 It was made for Laser Light analysis, that is why it needs to be connected with right hardware, which works via standard web camera interface,
 but have some differences in light perception.
 
-![1](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/usb1.jpg)
+![1](https://optiklab.github.io/blog/img/usb1.jpg)
 
-![2](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/usb2.jpg)
+![2](https://optiklab.github.io/blog/img/usb2.jpg)
